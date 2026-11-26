@@ -1,0 +1,8 @@
+{
+    "name": "beacon-pr",
+    "version": "1.0.0",
+    "type": "module",
+    "bin": {
+        "beacon-pr": "./index.mjs"
+    }
+}

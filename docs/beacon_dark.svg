@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 160" width="900" height="160" role="img" aria-label="Beacon">
+  <title>Beacon</title>
+  <g fill="#38bdf8">
+    <rect x="14" y="96" width="26" height="34" rx="6" opacity="0.45"/>
+    <rect x="48" y="76" width="26" height="54" rx="6" opacity="0.65"/>
+    <rect x="82" y="50" width="26" height="80" rx="6" opacity="0.85"/>
+    <rect x="116" y="26" width="26" height="104" rx="6" opacity="1"/>
+  </g>
+  <text x="176" y="122" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="104" font-weight="700" fill="#f0f9ff" letter-spacing="-3">beacon</text>
+</svg>

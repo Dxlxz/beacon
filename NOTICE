@@ -1,0 +1,16 @@
+Beacon
+Copyright 2026 Dale Jeffrey Gilimon
+
+This product includes software developed as Uptime Kuma
+(https://github.com/louislam/uptime-kuma), Copyright (c) Louis Lam and
+contributors, released under the MIT License.
+
+Modifications in this distribution: the package and product name were
+renamed (uptime-kuma -> beacon), the environment prefix changed to
+BEACON_*, the server entry module, database template, push client and
+release tooling renamed, the brand assets, README and CI rebuilt.
+
+The Docker build still consumes the upstream base images named in
+docker/dockerfile; they are build inputs, not our packages.
+
+The full license text is in LICENSE.
